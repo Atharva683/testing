@@ -1,0 +1,12 @@
+{
+  "name": "spike-volume-testing",
+  "version": "1.0.0",
+  "description": "A demo for spike and volume testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
