@@ -1,6 +1,6 @@
 const express = require('express');
 const app = express();
-const PORT = 3001;
+const DEFAULT_PORT = 3001;
 
 // Serve static files from the "public" directory
 app.use(express.static('public'));
@@ -88,6 +88,7 @@ app.post('/buy', (req, res) => {
     }, delay);
 });
 
+const PORT = process.env.PORT || DEFAULT_PORT;
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
 });
